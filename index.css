@@ -1,0 +1,423 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+.top-bar {
+    background: linear-gradient(to right, #007bff 50%, #000 50%);
+    padding: 10px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: justify;
+    color: #fff;
+    position: relative;
+}
+
+.top-bar::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 20px;
+    height: 20px;
+    background-color: #fff;
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 1;
+}
+
+.contact-info span {
+    margin-right: 20px;
+    font-size: 14px;
+}
+
+.contact-info i {
+    margin-right: 5px;
+    /* Tu apne icon fonts ya images ka styling yahan add kar dena */
+}
+
+.social-links a {
+    color: #fff;
+    text-decoration: none;
+    margin-left: 10px;
+}
+
+.social-links a:first-child {
+    margin-left: 0;
+}
+
+.social-links img {
+    width: 20px;
+    height: 20px;
+    vertical-align: middle;
+}
+
+.social-links a img:first-child {
+    margin-left: 0;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    background-color: #fff;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: #007bff;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: #333;
+    margin-left: 20px;
+    font-size: 16px;
+}
+
+.navbar a.active {
+    color: #007bff;
+}
+
+.navbar a:hover {
+    color: #007bff;
+}
+
+.actions .search-icon {
+    display: inline-block;
+    width: 16px;
+    height: 16px;
+    background-color: #007bff;
+    border-radius: 50%;
+    vertical-align: middle;
+    margin-right: 10px;
+    /* Tu apne search icon ka path ya styling yahan add kar dena */
+}
+
+.actions .btn {
+    background-color: #007bff;
+    color: #fff;
+    padding: 5px 15px;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+.actions .btn:hover {
+    background-color: #0056b3;
+}
+
+.hero {
+    position: absolute;
+    width: 1600px;
+    height: 766px;
+    left: 0px;
+    top: 152px;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.hero-text h2.subheading {
+    font-size: 24px;
+    color: #666;
+    margin-bottom: 10px;
+    font-style: italic;
+}
+
+.hero-text h1 {
+    font-size: 48px;
+    margin: 0;
+}
+
+.highlight {
+    color: #1a73e8;
+}
+
+.hero-text p {
+    font-size: 16px;
+    color: #666;
+}
+
+.reservation-btn {
+    background-color: #00aaff;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.photo-section {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.photo-placeholder {
+    width: 200px;
+    height: 200px;
+    border: 1px dashed #ccc;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #f0f0f0;
+}
+
+.background-image-placeholder {
+    position: center-top;
+    background-repeat: no-repeat;
+    background-size: 1600px 766px;
+    background: url('images/bg.jpg') no-repeat center center/cover;
+}
+
+/* Footer Styles */
+.footer {
+  background: #f8f9fc;
+  color: #000;
+  padding-top: 40px;
+  font-family: Arial, sans-serif;
+}
+
+.newsletter {
+  text-align: center;
+  padding: 30px 20px;
+  background-color: #4d97ff;
+  color: #fff;
+}
+
+.newsletter h2 {
+  font-size: 1.5rem;
+  margin-bottom: 15px;
+}
+
+.newsletter form {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.newsletter input {
+  padding: 12px 15px;
+  border: none;
+  border-radius: 25px;
+  width: 300px;
+  max-width: 80%;
+  outline: none;
+}
+
+.newsletter button {
+  padding: 12px 25px;
+  border: none;
+  border-radius: 25px;
+  background: #fff;
+  color: #4d97ff;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 20px;
+  padding: 40px 20px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.footer-box h3,
+.footer-box h4 {
+  margin-bottom: 15px;
+  font-size: 1.3rem;
+}
+
+.footer-box p {
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.footer-box ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-box ul li {
+  margin: 10px 0;
+  font-size: 0.9rem;
+}
+
+.footer-box ul li a {
+  text-decoration: none;
+  color: #000;
+  transition: 0.3s;
+}
+
+.footer-box ul li a:hover {
+  color: #4d97ff;
+}
+
+.footer-box .social a {
+  display: inline-block;
+  margin-right: 10px;
+  color: #4d97ff;
+  font-size: 1.2rem;
+  transition: 0.3s;
+}
+
+.footer-box .social a:hover {
+  color: #000;
+}
+
+.footer-box .insta-images {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px;
+}
+
+.footer-box .insta-images img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.footer-box .contact i {
+  margin-right: 8px;
+  color: #4d97ff;
+}
+
+.copyright {
+  text-align: center;
+  padding: 15px;
+  background: #4477f8;
+  font-size: 0.9rem;
+}
+
+/* Blogs Section */
+.blogs {
+  padding: 60px 20px;
+  background: #fff;
+  text-align: center;
+}
+
+.blog-header h2 {
+  font-size: 2rem;
+  margin-bottom: 30px;
+  color: #000;
+}
+
+.blog-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.blog-card {
+  background: #f8f9fc;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  transition: 0.3s;
+}
+
+.blog-card:hover {
+  transform: translateY(-5px);
+}
+
+.blog-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.blog-content {
+  padding: 20px;
+}
+
+.blog-content h3 {
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+}
+
+.blog-content p {
+  font-size: 0.9rem;
+  color: #555;
+  margin-bottom: 15px;
+}
+
+.blog-content a {
+  color: #4d97ff;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.blog-content a:hover {
+  color: #000;
+}
+
+.travel-banner {
+  background: url('images/banner.jpg') center/cover no-repeat;
+  padding: 100px 20px;
+  text-align: center;
+  color: #fff;
+  position: relative;
+}
+
+.travel-banner::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+
+.banner-content {
+  position: relative;
+  max-width: 700px;
+  margin: auto;
+}
+
+.banner-content h2 {
+  font-size: 2.2rem;
+  margin-bottom: 20px;
+  line-height: 1.3;
+}
+
+.banner-content h2 span {
+  color: #fff;
+  font-weight: 700;
+}
+
+.banner-content p {
+  font-size: 1rem;
+  line-height: 1.6;
+  margin-bottom: 25px;
+}
+
+.banner-btn {
+  display: inline-block;
+  padding: 12px 30px;
+  background: #4d97ff;
+  color: #fff;
+  font-weight: 600;
+  border-radius: 25px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.banner-btn:hover {
+  background: #ffffff;
+  color: #4d97ff;
+}
+}
